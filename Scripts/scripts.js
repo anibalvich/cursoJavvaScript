@@ -91,7 +91,7 @@ while(confirmarJuego) {
         mensajeFinal(nombre, puntaje, preguntas.length);
         confirmarJuego = confirm(`¿Quieres volver a jugar, ${nombre.trim()}?`);
         if(confirmarJuego) {
-            otroJugador = confirm("¿Quieres que otra persona juegue?. Si ees asi, selecciona Cancelar y luego ingresa el nombre del nuevo jugador.");
+            otroJugador = confirm("¿Quieres que otra persona juegue?. Si es asi, selecciona Cancelar.");
         }
     }
 }
